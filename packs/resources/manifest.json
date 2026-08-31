@@ -1,0 +1,17 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "RealmShift RTS Resources",
+    "description": "Resource pack for RealmShift RTS",
+    "uuid": "3d9e4f6b-4b9c-45f2-dbe1-6b5c7c0f3403",
+    "version": [1, 0, 4],
+    "min_engine_version": [1, 21, 0]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "4e0f5a7c-5cad-4603-ecf2-7c6d8d104504",
+      "version": [1, 0, 4]
+    }
+  ]
+}
